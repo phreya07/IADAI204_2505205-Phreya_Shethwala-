@@ -7,6 +7,7 @@ Interactive Tableau dashboard exploring IPL batting and bowling performance, tea
 **CRS:** Artificial Intelligence  
 **Course:** The Art of Storytelling with Data  
 **Assessment:** Summative Assessment, Task 1 — IPL Cricket Data Analysis  
+**School Name:** Udgam School For Chlidren 
 
 ## Project Overview
 
