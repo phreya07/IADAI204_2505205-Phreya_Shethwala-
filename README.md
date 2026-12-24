@@ -74,3 +74,10 @@ These patterns can guide further analysis, but they cannot establish that
 winning the toss caused a team to win. A follow-up analysis could compare toss
 decisions within the same venue and season, with a minimum match count for
 each comparison.
+
+# Tableau link: https://public.tableau.com/views/SA-IPLPerformanceRivalriesandTossOutcomes/IPLPerformanceRivalriesandTossOutcomesastheheadingforallsevencharts_?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+
+<img width="1731" height="983" alt="image" src="https://github.com/user-attachments/assets/f96b6f1b-b5e5-442b-b6f9-e773a6e6774d" />
+
+
+
