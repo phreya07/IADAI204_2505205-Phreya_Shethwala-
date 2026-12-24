@@ -78,7 +78,7 @@ each comparison.
 
 # Tableau link: https://public.tableau.com/views/SA-IPLPerformanceRivalriesandTossOutcomes/IPLPerformanceRivalriesandTossOutcomesastheheadingforallsevencharts_?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 
-<img width="943" height="486" alt="Screenshot 2026-12-24 223510" src="https://github.com/user-attachments/assets/b3192079-26aa-424d-8df5-f4430a865ab4" /> ![IPL Tableau dashboard](./ipl-dashboard.png)
+![IPL Performance, Rivalries, and Toss Outcomes dashboard](./ipl-dashboard.png)
 
 
 
