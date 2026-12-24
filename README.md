@@ -77,7 +77,8 @@ each comparison.
 
 # Tableau link: https://public.tableau.com/views/SA-IPLPerformanceRivalriesandTossOutcomes/IPLPerformanceRivalriesandTossOutcomesastheheadingforallsevencharts_?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 
-<img width="1731" height="983" alt="image" src="https://github.com/user-attachments/assets/f96b6f1b-b5e5-442b-b6f9-e773a6e6774d" />
+<img width="1899" height="973" alt="image" src="https://github.com/user-attachments/assets/4409922a-88c5-4f4f-ae70-874cf7abf54a" />
+
 
 
 
